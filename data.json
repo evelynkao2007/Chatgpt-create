@@ -1,217 +1,122 @@
 {
   "project": {
-    "name": "大學生活小程式",
+    "name": "吉他社｜一把吉他，一群朋友",
     "version": "1.0.0",
-    "locale": "zh-TW",
-    "theme": {
-      "background": "奶油白",
-      "accent": "鼠尾草綠"
-    }
+    "language": "zh-Hant",
+    "source_file": "index.html",
+    "description": "依照使用者提供的完整 HTML 網站原始碼整理。"
   },
-  "food_categories": {
-    "日式料理": [
-      {
-        "name": "壽司",
-        "price": 120
-      },
-      {
-        "name": "日式丼飯",
-        "price": 130
-      },
-      {
-        "name": "咖哩飯",
-        "price": 110
-      },
-      {
-        "name": "豬排飯",
-        "price": 140
-      },
-      {
-        "name": "烏龍麵",
-        "price": 100
-      },
-      {
-        "name": "拉麵",
-        "price": 160
-      }
-    ],
-    "韓式料理": [
-      {
-        "name": "韓式拌飯",
-        "price": 130
-      },
-      {
-        "name": "韓式炸雞",
-        "price": 160
-      },
-      {
-        "name": "泡菜鍋",
-        "price": 150
-      },
-      {
-        "name": "韓式烤肉飯",
-        "price": 170
-      }
-    ],
-    "義式料理": [
-      {
-        "name": "義大利麵",
-        "price": 150
-      },
-      {
-        "name": "焗烤飯",
-        "price": 160
-      },
-      {
-        "name": "披薩",
-        "price": 180
-      },
-      {
-        "name": "燉飯",
-        "price": 160
-      }
-    ],
-    "中式料理": [
-      {
-        "name": "滷肉飯",
-        "price": 70
-      },
-      {
-        "name": "水餃",
-        "price": 90
-      },
-      {
-        "name": "炒飯",
-        "price": 100
-      },
-      {
-        "name": "便當",
-        "price": 110
-      },
-      {
-        "name": "牛肉麵",
-        "price": 150
-      }
-    ],
-    "麵食": [
-      {
-        "name": "乾麵",
-        "price": 65
-      },
-      {
-        "name": "鍋燒意麵",
-        "price": 100
-      },
-      {
-        "name": "麻辣燙",
-        "price": 130
-      },
-      {
-        "name": "酸辣粉",
-        "price": 120
-      }
-    ],
-    "飯類": [
-      {
-        "name": "雞腿飯",
-        "price": 120
-      },
-      {
-        "name": "排骨飯",
-        "price": 110
-      },
-      {
-        "name": "燒肉飯",
-        "price": 120
-      },
-      {
-        "name": "咖哩雞飯",
-        "price": 110
-      }
-    ],
-    "健康餐": [
-      {
-        "name": "舒肥雞胸餐",
-        "price": 140
-      },
-      {
-        "name": "鮭魚餐盒",
-        "price": 170
-      },
-      {
-        "name": "蔬菜餐盒",
-        "price": 120
-      },
-      {
-        "name": "烤雞沙拉",
-        "price": 130
-      }
-    ],
-    "速食": [
-      {
-        "name": "漢堡",
-        "price": 100
-      },
-      {
-        "name": "炸雞套餐",
-        "price": 150
-      },
-      {
-        "name": "薯條套餐",
-        "price": 120
-      },
-      {
-        "name": "三明治",
-        "price": 80
-      }
+  "design": {
+    "style": "手帳拼貼風",
+    "colors": {
+      "background": "#f4ecdf",
+      "paper": "#fffdf6",
+      "pink": "#f3d6d1",
+      "brown": "#725448",
+      "sage": "#dfe8d7",
+      "yellow": "#f4e5ad"
+    },
+    "fonts": [
+      "Zen Maru Gothic",
+      "Ma Shan Zheng",
+      "Noto Sans TC"
     ]
   },
-  "premium_foods": [
+  "sections": [
     {
-      "name": "和牛燒肉",
-      "price": 450
+      "id": "background-music",
+      "title": "background-music"
     },
     {
-      "name": "高級壽司套餐",
-      "price": 380
+      "id": "home",
+      "title": "一把吉他，一群朋友。"
     },
     {
-      "name": "松露燉飯",
-      "price": 420
+      "id": "about",
+      "title": "關於吉他社"
     },
     {
-      "name": "韓式烤肉套餐",
-      "price": 350
+      "id": "team",
+      "title": "幹部動物圖鑑"
     },
     {
-      "name": "牛排套餐",
-      "price": 480
+      "id": "activities",
+      "title": "吉他社的日常"
     },
     {
-      "name": "海鮮丼飯",
-      "price": 390
+      "id": "media",
+      "title": "社團活動相簿"
+    },
+    {
+      "id": "info",
+      "title": "社課小資訊"
+    },
+    {
+      "id": "guestbook",
+      "title": "留言板與聯絡我們"
+    },
+    {
+      "id": "song-wall",
+      "title": "分享你的愛歌 ♡"
+    },
+    {
+      "id": "instrument-game",
+      "title": "樂器名稱配對 ♡"
+    },
+    {
+      "id": "music-quiz",
+      "title": "音樂小知識問答 ♡"
+    },
+    {
+      "id": "practice-tools",
+      "title": "練習小角落"
+    },
+    {
+      "id": "join",
+      "title": "一起加入吉他社吧！"
     }
   ],
-  "transaction_categories": {
-    "expense": [
-      "飲食",
-      "交通",
-      "購物",
-      "娛樂",
-      "學習",
-      "生活用品",
-      "其他"
-    ],
-    "income": [
-      "生活費",
-      "打工收入",
-      "獎學金",
-      "其他收入"
-    ]
+  "features": [
+    "吉他社首頁與社團介紹",
+    "幹部圖鑑與互動式成員介紹",
+    "社團日常與活動相簿",
+    "社課資訊",
+    "留言板",
+    "社員愛歌分享牆",
+    "樂器圖案與名稱配對遊戲",
+    "音樂小知識問答遊戲",
+    "吉他練習清單與進度保存",
+    "常用吉他和弦提示",
+    "背景音樂播放器"
+  ],
+  "browser_storage": [
+    {
+      "key": "guitarClubFavoriteSongs_v1",
+      "purpose": "儲存社員分享的歌曲資料",
+      "fields": [
+        "name",
+        "artist",
+        "by",
+        "reason",
+        "time"
+      ]
+    },
+    {
+      "key": "guitarClubPracticeChecklist_v1",
+      "purpose": "儲存練習清單各項完成狀態",
+      "fields": [
+        "boolean checklist values"
+      ]
+    }
+  ],
+  "music": {
+    "title": "五月天《乾杯》",
+    "playback": "YouTube 嵌入播放器",
+    "note": "使用者原始碼包含 YouTube 影片連結與指定播放片段。"
   },
-  "storage": {
-    "mode": "browser-localStorage",
-    "key": "campusLifeData",
-    "note": "網站資料存在目前瀏覽器；清除瀏覽器網站資料可能導致紀錄消失。"
-  }
+  "notes": [
+    "網站目前以純前端 HTML、CSS、JavaScript 運作。",
+    "留言板及歌曲分享資料是否能跨裝置共用，需視原始碼中的實作方式；目前可確認歌曲分享及練習清單使用 localStorage。",
+    "database.sql 是未來接入 SQLite 後端時可用的資料表設計，不代表目前網站已連線資料庫。"
+  ]
 }
